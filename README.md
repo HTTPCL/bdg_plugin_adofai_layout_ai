@@ -6,6 +6,8 @@
 
 这是 [Beat Data Generator](https://github.com/BUGJI/beat_data_generator)（BDG）的**独立导出插件**，通过本机安装的 ADOFAI Layout AI 后端，把 BDG 踩点转换为 `.adofai` 谱面。
 
+> 仓库状态：当前暂存于 `HTTPCL` 个人账号，计划转移至 `beat-data-generator` 组织。转移后 GitHub 会自动重定向旧链接。
+
 - 使用 BDG Plugin API v2，注册在「导出 → 插件导出」菜单。
 - 只读取非隐藏的普通踩点轨；排除 BPM、Twirl 和多押控制轨。
 - 同一拍位（beat 归一化到 `1e-6`）有 N 个普通踩点时，生成 1 个原始方块和 N−1 个顺序伪押方块。
@@ -80,8 +82,8 @@ test/             Node 内置测试
 
 - 算法与流程：[docs/DESIGN.md](docs/DESIGN.md)
 - 贡献说明：[CONTRIBUTING.md](CONTRIBUTING.md)
-- 设计说明：<https://github.com/{owner}/adofai-layout-ai/blob/main/docs/superpowers/specs/2026-12-11-bdg-pseudo-multipress-export-design.md>
-- 实现计划：<https://github.com/{owner}/adofai-layout-ai/blob/main/docs/superpowers/plans/2026-12-11-bdg-pseudo-multipress-export.md>
+- 设计说明：<https://github.com/HTTPCL/adofai-layout-ai/blob/main/docs/superpowers/specs/2026-12-11-bdg-pseudo-multipress-export-design.md>
+- 实现计划：<https://github.com/HTTPCL/adofai-layout-ai/blob/main/docs/superpowers/plans/2026-12-11-bdg-pseudo-multipress-export.md>
 
 ## English
 
