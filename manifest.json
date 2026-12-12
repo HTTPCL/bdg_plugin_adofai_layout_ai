@@ -1,0 +1,15 @@
+{
+  "id": "dev.adofai-layout-ai.bdg-export",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "name": {
+    "zh": "ADOFAI Layout AI 导出",
+    "en": "ADOFAI Layout AI Export"
+  },
+  "description": {
+    "zh": "从 BDG 踩点生成 ADOFAI 布局；同刻多押转换为顺序伪押方块。",
+    "en": "Generate an ADOFAI layout from BDG markers with sequential pseudo-press tiles."
+  },
+  "main": "main.js",
+  "renderer": "renderer.js"
+}
