@@ -6,7 +6,7 @@
 
 这是 [Beat Data Generator](https://github.com/BUGJI/beat_data_generator)（BDG）的**独立导出插件**，通过本机安装的 ADOFAI Layout AI 后端，把 BDG 踩点转换为 `.adofai` 谱面。
 
-> 仓库状态：当前暂存于 `HTTPCL` 个人账号，计划转移至 `beat-data-generator` 组织。转移后 GitHub 会自动重定向旧链接。
+> 仓库归属：`beat-data-generator` 组织。
 
 - 使用 BDG Plugin API v2，注册在「导出 → 插件导出」菜单。
 - 只读取非隐藏的普通踩点轨；排除 BPM、Twirl 和多押控制轨。
